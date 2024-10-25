@@ -29,7 +29,7 @@ Die Software ist in der Arduino IDE umgesetzt. Die Displayausgabe ist im Sketch 
 ## Installation
 1.	Schließe das Display gemäß dem angegebenen Pin-Mapping an den ESP32 an (SCL: IO22, SDA: IO21). Die Kondensatoren sind optional. 
 
-
+![](https://github.com/Sorbat/Test/blob/main/Wiring.png)
  
 2.	Öffne den Sketch in der Arduino IDE. Installieren die fehlenden Bibliotheken (z.B. U8g2lib.h). Konfiguriere in Zeile 22+23 die WLAN Zugangsdaten und in Zeile 28-31 das angeschlossene Display. Trage bei „Abfrage von der DTU“ die IP-Adresse der DTU ein.
 3.	Lade den Sketch auf den ESP32 hoch.
@@ -38,7 +38,9 @@ Die Software ist in der Arduino IDE umgesetzt. Die Displayausgabe ist im Sketch 
 Das Zusatzdisplay kann mit diversen DTU-Gehäusen umgesetzt werden, da der Aufbau ähnlich einer simplen DTU ist, nur ohne Funkmodule.
 
 ## Beispiele
- 
+
 Testaufbau mit 4 Displays
+![](https://github.com/Sorbat/Test/blob/main/20240812_ESP8266_1.jpg)
  
-Anzeige auf einem 2,42“ Display 
+Anzeige auf einem 2,42“ Display
+![](https://github.com/Sorbat/Test/blob/main/2%2C42%20display.JPG)

@@ -19,12 +19,12 @@ Die Software ist in der Arduino IDE umgesetzt. Die Displayausgabe ist im Sketch 
 •	Kompatibel mit OpenDTU und AhoyDTU
 
 ## Hardware
-•	ESP32 https://www.amazon.de/dp/B071P98VTG
-•	D1 Mini https://www.amazon.de/dp/B0754N794H
-•	0,96“ https://www.amazon.de/dp/B01L9GC470/
-•	1,3“ https://www.amazon.de/dp/B078J78R45/
-•	1,54“ 
-•	2,42“ 
+- ESP32 https://www.amazon.de/dp/B071P98VTG
+- D1 Mini https://www.amazon.de/dp/B0754N794H
+- 0,96“ https://www.amazon.de/dp/B01L9GC470/
+- 1,3“ https://www.amazon.de/dp/B078J78R45/
+- 1,54“ 
+- 2,42“ 
 
 ## Installation
 1.	Schließe das Display gemäß dem angegebenen Pin-Mapping an den ESP32 an (SCL: IO22, SDA: IO21). Die Kondensatoren sind optional. 

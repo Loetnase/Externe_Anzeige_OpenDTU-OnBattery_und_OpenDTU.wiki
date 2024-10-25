@@ -13,10 +13,10 @@ Das Display zeigt Informationen wie z.B.
 Die Software ist in der Arduino IDE umgesetzt. Die Displayausgabe ist im Sketch individuell anpassbar. Es können sämtliche Informationen angezeigt werden, welche über die API bereitgestellt werden.
 
 ## Features
-•	Unterstützung verschiedener Displays (0,96“, 1.3", 1,54“, 2,42“ I2C OLED-Displays) 
-•	Echtzeitdatenanzeige von OpenDTU / Ahoy, inklusive Leistungsübersicht und Inverterstatus
-•	Einfaches Pin-Mapping für ESP32 oder D1 Mini 
-•	Kompatibel mit OpenDTU und AhoyDTU
+- Unterstützung verschiedener Displays (0,96“, 1.3", 1,54“, 2,42“ I2C OLED-Displays) 
+- Echtzeitdatenanzeige von OpenDTU / Ahoy, inklusive Leistungsübersicht und Inverterstatus
+- Einfaches Pin-Mapping für ESP32 oder D1 Mini 
+- Kompatibel mit OpenDTU und AhoyDTU
 
 ## Hardware
 - ESP32 https://www.amazon.de/dp/B071P98VTG

@@ -29,7 +29,7 @@ Die Software ist in der Arduino IDE umgesetzt. Die Displayausgabe ist im Sketch 
 ## Installation
 1.	Schließe das Display gemäß dem angegebenen Pin-Mapping an den ESP32 an (SCL: IO22, SDA: IO21). Die Kondensatoren sind optional. 
 
-![](https://github.com/Sorbat/Test/blob/main/Wiring.png)
+![](https://github.com/Loetnase/Externe_Anzeige_OpenDTU-OnBattery_und_OpenDTU/blob/main/opendtu-zusatzdisplay-wiring.jpg)
  
 2.	Öffne den Sketch in der Arduino IDE. Installieren die fehlenden Bibliotheken (z.B. U8g2lib.h). Konfiguriere in Zeile 22+23 die WLAN Zugangsdaten und in Zeile 28-31 das angeschlossene Display. Trage bei String open_0_IP die IP-Adresse der DTU ein.
 3.	Lade den Sketch auf den ESP32 hoch.

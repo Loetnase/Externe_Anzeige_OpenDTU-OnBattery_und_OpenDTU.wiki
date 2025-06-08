@@ -24,7 +24,7 @@ Die Software ist in der Arduino IDE umgesetzt. Die Displayausgabe ist im Sketch 
 - 0,96“ https://www.amazon.de/dp/B01L9GC470/
 - 1,3“ https://www.amazon.de/dp/B078J78R45/
 - 1,54“ 
-- 2,42“ 
+- 2,42“ https://de.aliexpress.com/item/1005008850969792.html
 
 ## Installation
 1.	Schließe das Display gemäß dem angegebenen Pin-Mapping an den ESP32 an:

@@ -27,7 +27,14 @@ Die Software ist in der Arduino IDE umgesetzt. Die Displayausgabe ist im Sketch 
 - 2,42“ 
 
 ## Installation
-1.	Schließe das Display gemäß dem angegebenen Pin-Mapping an den ESP32 an (SCL: IO22, SDA: IO21). Die Kondensatoren sind optional. 
+1.	Schließe das Display gemäß dem angegebenen Pin-Mapping an den ESP32 an:
+
+I2C SCL/CLK   = GPIO 1
+I2C SDA       = GPIO 2
+AM312 PIR     = GPIO 12, Bewegungsmelder, optional
+LED1 Blue     = GPIO 17, (Statusanzeige, optional)
+LED2 White    = GPIO 18, (Statusanzeige, optional)
+
 
 ![](https://github.com/Loetnase/Externe_Anzeige_OpenDTU-OnBattery_und_OpenDTU/blob/main/opendtu-zusatzdisplay-wiring.jpg)
  

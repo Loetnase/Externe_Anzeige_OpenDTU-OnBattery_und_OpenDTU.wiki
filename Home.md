@@ -1,5 +1,5 @@
 # Zusatzdisplay für OpenDTU / Ahoy
-Dieses Projekt ist ein externes Zusatzdisplay auf Basis eines ESP32 oder D1 Mini und einem SSD1306 oder SH1106 zur Visualisierung von Live-Daten von OpenDTU / Ahoy.
+Dieses Projekt ist ein externes Zusatzdisplay auf Basis eines ESP32-S3 N16R8 und einem SSD1306 oder SH1106 zur Visualisierung von Live-Daten von OpenDTU / Ahoy.
 
 Das Display zeigt Informationen wie z.B. 
 

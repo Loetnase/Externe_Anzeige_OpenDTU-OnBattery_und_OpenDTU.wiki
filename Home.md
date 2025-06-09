@@ -26,7 +26,7 @@ Die Software ist in der Arduino IDE umgesetzt. Die Displayausgabe ist im Sketch 
 - 2,42“ https://de.aliexpress.com/item/1005008850969792.html
 
 ## Installation
-1.	Schließe das Display gemäß dem angegebenen Pin-Mapping an den ESP32 an:
+1.	Schließe das Display gemäß dem angegebenen Pin-Mapping an den ESP32-S3 an:
 
 * I2C SCL/CLK   = GPIO 1
 * I2C SDA       = GPIO 2

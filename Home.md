@@ -15,7 +15,7 @@ Die Software ist in der Arduino IDE umgesetzt. Die Displayausgabe ist im Sketch 
 ## Features
 - Unterstützung verschiedener Displays (0,96“, 1.3", 1,54“, 2,42“ I2C OLED-Displays) 
 - Echtzeitdatenanzeige von OpenDTU / Ahoy, inklusive Leistungsübersicht und Inverterstatus
-- Einfaches Pin-Mapping für ESP32 oder D1 Mini 
+- Einfaches Pin-Mapping für ESP32-S3 N16R8 
 - Kompatibel mit OpenDTU und AhoyDTU
 
 ## Hardware

@@ -1,5 +1,5 @@
 # Zusatzdisplay für OpenDTU / Ahoy
-Dieses Projekt ist ein externes Zusatzdisplay auf Basis eines ESP32-S3 N16R8 und einem SSD1306 oder SH1106 zur Visualisierung von Live-Daten von OpenDTU / Ahoy.
+Dieses Projekt ist ein externes Zusatzdisplay auf Basis eines ESP32-S3 N16R8 und einem SSD1306 oder SH1106 zur Visualisierung von Live-Daten von OpenDTU.
 
 Das Display zeigt Informationen wie z.B. 
 
@@ -14,9 +14,9 @@ Die Software ist in der Arduino IDE umgesetzt. Die Displayausgabe ist im Sketch 
 
 ## Features
 - Unterstützung verschiedener Displays (0,96“, 1.3", 1,54“, 2,42“ I2C OLED-Displays) 
-- Echtzeitdatenanzeige von OpenDTU / Ahoy, inklusive Leistungsübersicht und Inverterstatus
+- Echtzeitdatenanzeige von OpenDTU, inklusive Leistungsübersicht und Inverterstatus
 - Einfaches Pin-Mapping für ESP32-S3 N16R8 
-- Kompatibel mit OpenDTU und AhoyDTU
+- Kompatibel mit OpenDTU
 
 ## Hardware
 - ESP32-S3 DevKitC N16R8 https://www.amazon.de/dp/B0CLD4QKT1

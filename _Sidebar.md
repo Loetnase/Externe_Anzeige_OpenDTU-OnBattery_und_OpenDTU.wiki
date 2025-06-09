@@ -1,5 +1,3 @@
 # Releases
 
-[2024.10.25](https://github.com/Sorbat/Test/releases/tag/2024.10.25)
-
-
+[2025.06.09](https://github.com/Loetnase/Externe_Anzeige_OpenDTU-OnBattery_und_OpenDTU/releases/tag/09.06.2025)

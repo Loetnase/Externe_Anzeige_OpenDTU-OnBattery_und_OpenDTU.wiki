@@ -50,7 +50,6 @@ Testaufbau mit 4 Displays
  
 Anzeige auf einem 2,42“ Display
 ![](https://github.com/Sorbat/Test/blob/main/2%2C42%20display.JPG)
-![](https://github.com/Loetnase/Externe_Anzeige_OpenDTU-OnBattery_und_OpenDTU/blob/main/open_wifi.jpg?raw=true)
 ![](https://github.com/Loetnase/Externe_Anzeige_OpenDTU-OnBattery_und_OpenDTU/blob/main/open_wifi.jpg)
 ![](https://github.com/Loetnase/Externe_Anzeige_OpenDTU-OnBattery_und_OpenDTU/blob/main/open_symbol.jpg)
 ![](https://github.com/Loetnase/Externe_Anzeige_OpenDTU-OnBattery_und_OpenDTU/blob/main/open_status.jpg)

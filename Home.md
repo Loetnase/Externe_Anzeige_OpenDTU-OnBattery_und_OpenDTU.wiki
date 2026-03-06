@@ -46,7 +46,7 @@ Das Zusatzdisplay kann mit diversen DTU-Gehäusen umgesetzt werden, da der Aufba
 ## Beispiele
 
 Testaufbau mit 4 Displays
-![](https://github.com/Sorbat/Test/blob/main/20240812_ESP8266_1.jpg)
+![](https://github.com/Loetnase/Externe_Anzeige_OpenDTU-OnBattery_und_OpenDTU/blob/main/20240812_ESP8266_1.jpg)
  
 Anzeige auf einem 2,42“ Display
 ![](https://github.com/Sorbat/Test/blob/main/2%2C42%20display.JPG)
